@@ -1,0 +1,276 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* =========================
+   MENU DE NAVEGAÇÃO
+========================= */
+
+nav {
+    background-color: #ff6b00;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    font-weight: bold;
+}
+
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    background-color: black;
+
+    object-fit: contain;
+
+    border: 3px solid white;
+
+    padding: 5px;
+
+    box-sizing: border-box;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+button {
+    background: #ff6b00;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    padding: 10px 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e65c00;
+}
+
+/* =========================
+   FORMULÁRIOS
+========================= */
+
+.formulario {
+    width: 350px;
+    margin: 50px auto;
+}
+
+.formulario h1,
+.formulario h2 {
+    text-align: center;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+
+    border: none;
+    border-radius: 5px;
+
+    box-sizing: border-box;
+}
+
+.formulario button {
+    width: 100%;
+}
+
+/* =========================
+   PERFIL
+========================= */
+
+.perfil {
+    width: 500px;
+    margin: 50px auto;
+
+    text-align: center;
+
+    background: #1b1b1b;
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+.perfil img {
+    margin: 20px 0;
+}
+
+/* =========================
+   PÁGINA INICIAL
+========================= */
+
+section {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+section h2 {
+    font-size: 36px;
+}
+
+section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   ESPAÇOS DE ESPORTE
+========================= */
+
+.espacos{
+
+    width:80%;
+
+    margin:40px auto;
+
+}
+
+.card{
+
+    background:#222;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+    border-radius:10px;
+
+    border-left:6px solid #ff6b00;
+
+}
+
+.card h2{
+
+    margin-top:0;
+
+}
+
+.card button{
+
+    margin-top:10px;
+
+}
+
+
+/*''''''''''''''''''''''*/
+
+.tabela-reservas{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+}
+
+.tabela-reservas th,
+.tabela-reservas td{
+
+    border:1px solid #555;
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+.tabela-reservas th{
+
+    background:#ff6b00;
+
+    color:white;
+
+}
+
+.tabela-reservas tr:nth-child(even){
+
+    background:#222;
+
+}
+
+.tabela-reservas tr:hover{
+
+    background:#333;
+
+}
+
+
+
+
+/*'''''''''''''''*/
+
+.espacos{
+    width: 90%;
+    margin: 40px auto;
+}
+
+.espacos h1{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.card{
+    background: #1f1f1f;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 6px solid #ff6b00;
+}
+
+.card h2{
+    margin-top: 0;
+    color: #ff6b00;
+}
+
+.card button{
+    width: 100%;
+}

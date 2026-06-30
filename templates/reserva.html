@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Reservar Espaço</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="formulario">
+
+        <h1>Reservar Quadra</h1>
+
+        <h2>{{ espaco[1] }}</h2>
+
+        <p>
+
+            <strong>Tipo:</strong>
+
+            {{ espaco[2] }}
+
+        </p>
+
+        <p>
+
+            <strong>Endereço:</strong>
+
+            {{ espaco[3] }}
+
+        </p>
+
+        <p>
+
+            <strong>Valor por hora:</strong>
+
+            R$ {{ "%.2f"|format(espaco[4]) }}
+
+        </p>
+
+        <form action="/reservar" method="POST">
+
+            <input type="hidden" name="espaco_id" value="{{ espaco[0] }}">
+
+            <label>Data:</label>
+
+            <input type="date" name="data" required>
+
+            <br><br>
+
+            <label>Horário:</label>
+
+            <select name="horario">
+
+                <option>08:00</option>
+
+                <option>09:00</option>
+
+                <option>10:00</option>
+
+                <option>11:00</option>
+
+                <option>13:00</option>
+
+                <option>14:00</option>
+
+                <option>15:00</option>
+
+                <option>16:00</option>
+
+                <option>17:00</option>
+
+                <option>18:00</option>
+
+                <option>19:00</option>
+
+                <option>20:00</option>
+
+            </select>
+
+            <br><br>
+
+            <button>
+
+                Confirmar Reserva
+
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/espacos">
+
+            <button>
+
+                Voltar
+
+            </button>
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>

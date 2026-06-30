@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Cadastro - Sport Brasil</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    {% with mensagens = get_flashed_messages() %}
+
+    {% if mensagens %}
+
+    <script>
+
+        alert("{{ mensagens[0] }}");
+
+    </script>
+
+    {% endif %}
+
+    {% endwith %}
+
+    <div class="formulario">
+
+        <h1>Criar Conta</h1>
+
+        <form action="/cadastro" method="POST">
+
+            <input type="text" name="nome" placeholder="Nome Completo" required>
+
+            <input type="email" name="email" placeholder="E-mail" required>
+
+            <input type="tel" name="telefone" placeholder="Telefone">
+
+            <input type="password" name="senha" placeholder="Senha" required>
+
+            <button type="submit">
+
+                Cadastrar
+
+            </button>
+            <br><br>
+
+            <a href="/">
+                <button type="button">
+                    Voltar para Início
+                </button>
+            </a>
+        </form>
+
+        <p>
+
+            Já possui conta?
+
+            <a href="/login">
+
+                Entrar
+
+            </a>
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Login - Sport Brasil</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    {% with mensagens = get_flashed_messages() %}
+
+    {% if mensagens %}
+
+    <script>
+
+        alert("{{ mensagens[0] }}");
+
+    </script>
+
+    {% endif %}
+
+    {% endwith %}
+
+    <div class="formulario">
+
+        <h2>Entrar</h2>
+
+        <form action="/login" method="POST">
+
+            <input type="email" name="email" placeholder="E-mail" required>
+
+            <br><br>
+
+            <input type="password" name="senha" placeholder="Senha" required>
+
+            <br><br>
+
+            <button type="submit">
+
+                Entrar
+
+            </button>
+
+            <br><br>
+
+            <a href="/">
+                <button type="button">
+                    Voltar para Início
+                </button>
+            </a>
+
+        </form>
+
+        <p>
+
+            Não possui conta?
+
+            <a href="/cadastro">
+
+                Criar conta
+
+            </a>
+
+        </p>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sport Brasil</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo-container">
+
+            <img src="{{ url_for('static', filename='imagens/logo.png') }}" alt="Logo Sport Brasil" class="logo">
+
+            <h1>Sport Brasil</h1>
+
+        </div>
+
+        <ul>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/cadastro">Cadastro</a></li>
+            <li><a href="/perfil">Perfil</a></li>
+        </ul>
+
+    </nav>
+
+    <section>
+        <h2>Encontre espaços esportivos</h2>
+
+        <p>
+            Reserve quadras e campos de forma rápida e segura.
+        </p>
+
+        <a href="/espacos">
+
+            <button>
+
+                Buscar Agora
+
+            </button>
+
+        </a>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>

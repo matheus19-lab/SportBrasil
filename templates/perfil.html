@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Perfil</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    {% with mensagens = get_flashed_messages() %}
+
+    {% if mensagens %}
+
+    <script>
+
+        alert("{{ mensagens[0] }}");
+
+    </script>
+
+    {% endif %}
+
+    {% endwith %}
+
+    <div class="formulario">
+
+        <h1>Meu Perfil</h1>
+
+        <h3>Dados do usuário</h3>
+
+        <p>
+
+            <strong>Nome:</strong>
+
+            {{ nome }}
+
+        </p>
+
+        <p>
+
+            <strong>E-mail:</strong>
+
+            {{ email }}
+
+        </p>
+
+        <p>
+
+            <strong>Telefone:</strong>
+
+            {{ telefone }}
+
+        </p>
+
+        <hr>
+
+        <h3>Histórico de Reservas</h3>
+
+        {% if reservas %}
+
+        <table class="tabela-reservas">
+
+            <tr>
+
+                <th>Espaço</th>
+
+                <th>Data</th>
+
+                <th>Horário</th>
+
+                <th>Valor</th>
+
+                <th>Ação</th>
+
+            </tr>
+
+            {% for reserva in reservas %}
+
+            <tr>
+
+                <td>{{ reserva[1] }}</td>
+
+                <td>{{ reserva[2] }}</td>
+
+                <td>{{ reserva[3] }}</td>
+
+                <td>R$ {{ "%.2f"|format(reserva[4]) }}</td>
+
+                <td>
+
+                    <a href="/cancelar/{{ reserva[0] }}">
+
+                        <button>
+
+                            Cancelar
+
+                        </button>
+
+                    </a>
+
+                </td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        {% else %}
+
+        <p>Nenhuma reserva realizada.</p>
+
+        {% endif %}
+
+        <br>
+
+        <a href="/">
+
+            <button>
+
+                Voltar à página inicial
+
+            </button>
+
+        </a>
+
+        <br><br>
+
+        <button onclick="window.location.href='/logout'">
+
+            Sair
+
+        </button>
+
+    </div>
+
+</body>
+
+</html>
